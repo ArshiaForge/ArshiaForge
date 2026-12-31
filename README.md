@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Arshia 👋
 
-<!--
-**ArshiaForge/ArshiaForge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer | AI & Automation
 
-Here are some ideas to get you started:
+I'm a Python developer interested in building practical software solutions, integrating APIs, and developing AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do
+
+- Develop Python applications with modular architecture.
+- Integrate REST APIs and work with JSON data.
+- Build and manage software components for AI applications.
+- Integrate local AI models using Ollama.
+- Implement data persistence using JSON.
+- Write and run automated tests with Pytest.
+- Use Git and GitHub for version control.
+
+### Tech Stack
+
+**Languages:** Python
+
+**AI & LLM:** Ollama, Local LLM Integration
+
+**Backend & Data:** REST API, JSON
+
+**Testing:** Pytest
+
+**Tools:** Git, GitHub, VS Code
+
+### Featured Project
+
+**My-AI-Agent-v2**
+
+A personal AI agent development project focused on modular architecture, AI model management, Ollama integration, and reliable data persistence.
+
+### Contact
+
+Feel free to explore my repositories and connect with me!
+
